@@ -1,1 +1,1 @@
-[1. Basics of scrapy](1.-Basics-of-scrapy)
+[Basics of scrapy](Basics-of-scrapy)
