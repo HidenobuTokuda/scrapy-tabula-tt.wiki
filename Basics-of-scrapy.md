@@ -26,7 +26,7 @@ class ProjectItem(scrapy.Item):
 
 #### ii. Modify `<spider-name>.py`
 * Define the rule of crawling and scraping in the `<spider-name> class.`
-* In the follwing example([CB_PDF.py](https://github.com/HidenobuTokuda/scrapy-tabula-tt/blob/master/project/spiders/CB_PDF.py)), `rules` and `parse_item` were modified.
+* In the follwing example([CB_PDF.py](https://github.com/HidenobuTokuda/scrapy-tabula-tt/blob/master/project/spiders/CB_PDF.py)), `rules` and `parse_item` were modified. In this example, CSS selector is used, but XPath is also available for scrapy.
 
 ```python
 import scrapy
